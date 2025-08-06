@@ -1,0 +1,12 @@
+D:\luna_mistica_bot
+
+.\venv\Scripts\activate
+
+python bot.py
+
+
+
+
+PAYPAL_CLIENT_ID = "AWgIcd9bTW52VbV6k2x-mizSY-z9_BtnUo6FiQq_TSUJOgORxrVFyZHffSaB5v-BadoBA4tBI5nNCIFq"
+PAYPAL_SECRET = "EOtCOwKHDpbqJ7u8nAfEiWAuirXqUx4k4yfEgPI24-iH-bD-K6edUZ-c4Dl8Zs31qxJUU_Z2qAWT_4aB"
+PAYPAL_API_BASE = "https://api-m.sandbox.paypal.com"  # Usar "https://api-m.paypal.com" para producción
